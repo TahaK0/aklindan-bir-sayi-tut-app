@@ -1,0 +1,657 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A9400DBC2F36448B00269ACA /* anan2.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = A9400DBB2F36448B00269ACA /* anan2.mp3 */; };
+		A949113E2F3645F4009ED3B7 /* Apple Pay Success Sound Effect.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = A949113D2F3645F4009ED3B7 /* Apple Pay Success Sound Effect.mp3 */; };
+		A94911402F364614009ED3B7 /* buton.wav in Resources */ = {isa = PBXBuildFile; fileRef = A949113F2F364614009ED3B7 /* buton.wav */; };
+		A94911422F364628009ED3B7 /* minecraft.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = A94911412F364628009ED3B7 /* minecraft.mp3 */; };
+		A973F3902A8BE0F6007D2305 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = A9FFDAFA2A868C3C0007EA5F /* Main.storyboard */; };
+		A9A06CA02A8788B800F6F98D /* minecraft.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = A9A06C9F2A8788B800F6F98D /* minecraft.mp3 */; };
+		A9B397412A8A91AD000DECD6 /* Minecraft.ttf in Resources */ = {isa = PBXBuildFile; fileRef = A9C4A3AD2A86C0190081D6E7 /* Minecraft.ttf */; };
+		A9BED6F92A86EAC2004F0584 /* Apple Pay Success Sound Effect.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = A9BED6F82A86EAC2004F0584 /* Apple Pay Success Sound Effect.mp3 */; };
+		A9BED6FB2A86EACE004F0584 /* buton.wav in Resources */ = {isa = PBXBuildFile; fileRef = A9BED6FA2A86EACE004F0584 /* buton.wav */; };
+		A9FFDAF52A868C3C0007EA5F /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9FFDAF42A868C3C0007EA5F /* AppDelegate.swift */; };
+		A9FFDAF72A868C3C0007EA5F /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9FFDAF62A868C3C0007EA5F /* SceneDelegate.swift */; };
+		A9FFDAF92A868C3C0007EA5F /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9FFDAF82A868C3C0007EA5F /* ViewController.swift */; };
+		A9FFDAFE2A868C3D0007EA5F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A9FFDAFD2A868C3D0007EA5F /* Assets.xcassets */; };
+		A9FFDB012A868C3D0007EA5F /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = A9FFDAFF2A868C3D0007EA5F /* LaunchScreen.storyboard */; };
+		A9FFDB0C2A868C3D0007EA5F /* Aklindan_Bir_Sayi_TutTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9FFDB0B2A868C3D0007EA5F /* Aklindan_Bir_Sayi_TutTests.swift */; };
+		A9FFDB162A868C3D0007EA5F /* Aklindan_Bir_Sayi_TutUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9FFDB152A868C3D0007EA5F /* Aklindan_Bir_Sayi_TutUITests.swift */; };
+		A9FFDB182A868C3D0007EA5F /* Aklindan_Bir_Sayi_TutUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9FFDB172A868C3D0007EA5F /* Aklindan_Bir_Sayi_TutUITestsLaunchTests.swift */; };
+		A9FFDB262A8698020007EA5F /* ResultViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9FFDB252A8698020007EA5F /* ResultViewController.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		A9FFDB082A868C3D0007EA5F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A9FFDAE92A868C3C0007EA5F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A9FFDAF02A868C3C0007EA5F;
+			remoteInfo = "Aklindan Bir Sayi Tut";
+		};
+		A9FFDB122A868C3D0007EA5F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A9FFDAE92A868C3C0007EA5F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A9FFDAF02A868C3C0007EA5F;
+			remoteInfo = "Aklindan Bir Sayi Tut";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		A9400DBA2F36447300269ACA /* anan2.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; name = anan2.mp3; path = ../../../../Downloads/anan2.mp3; sourceTree = "<group>"; };
+		A9400DBB2F36448B00269ACA /* anan2.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; name = anan2.mp3; path = ../../../../Downloads/anan2.mp3; sourceTree = "<group>"; };
+		A949113D2F3645F4009ED3B7 /* Apple Pay Success Sound Effect.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; name = "Apple Pay Success Sound Effect.mp3"; path = "../../../Music/Music/Media.localized/Music/Unknown Artist/Unknown Album/Apple Pay Success Sound Effect.mp3"; sourceTree = "<group>"; };
+		A949113F2F364614009ED3B7 /* buton.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; name = buton.wav; path = ../../../Downloads/buton.wav; sourceTree = "<group>"; };
+		A94911412F364628009ED3B7 /* minecraft.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; name = minecraft.mp3; path = ../../../Downloads/minecraft.mp3; sourceTree = "<group>"; };
+		A9811A992A910A44001D222C /* anan.m4a */ = {isa = PBXFileReference; lastKnownFileType = file; name = anan.m4a; path = ../../../../../../anan.m4a; sourceTree = "<group>"; };
+		A9811A9B2A910A7C001D222C /* anan2.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; name = anan2.mp3; path = ../../../../../anan2.mp3; sourceTree = "<group>"; };
+		A9A06C9F2A8788B800F6F98D /* minecraft.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; name = minecraft.mp3; path = ../../../../../minecraft.mp3; sourceTree = "<group>"; };
+		A9BED6F82A86EAC2004F0584 /* Apple Pay Success Sound Effect.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; name = "Apple Pay Success Sound Effect.mp3"; path = "../../../../../Apple Pay Success Sound Effect.mp3"; sourceTree = "<group>"; };
+		A9BED6FA2A86EACE004F0584 /* buton.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; name = buton.wav; path = ../../../../../buton.wav; sourceTree = "<group>"; };
+		A9C4A3AD2A86C0190081D6E7 /* Minecraft.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = Minecraft.ttf; sourceTree = "<group>"; };
+		A9FFDAF12A868C3C0007EA5F /* Aklindan Bir Sayi Tut.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Aklindan Bir Sayi Tut.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		A9FFDAF42A868C3C0007EA5F /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		A9FFDAF62A868C3C0007EA5F /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		A9FFDAF82A868C3C0007EA5F /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		A9FFDAFB2A868C3C0007EA5F /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		A9FFDAFD2A868C3D0007EA5F /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A9FFDB002A868C3D0007EA5F /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		A9FFDB022A868C3D0007EA5F /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A9FFDB072A868C3D0007EA5F /* Aklindan Bir Sayi TutTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Aklindan Bir Sayi TutTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		A9FFDB0B2A868C3D0007EA5F /* Aklindan_Bir_Sayi_TutTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Aklindan_Bir_Sayi_TutTests.swift; sourceTree = "<group>"; };
+		A9FFDB112A868C3D0007EA5F /* Aklindan Bir Sayi TutUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Aklindan Bir Sayi TutUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		A9FFDB152A868C3D0007EA5F /* Aklindan_Bir_Sayi_TutUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Aklindan_Bir_Sayi_TutUITests.swift; sourceTree = "<group>"; };
+		A9FFDB172A868C3D0007EA5F /* Aklindan_Bir_Sayi_TutUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Aklindan_Bir_Sayi_TutUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		A9FFDB252A8698020007EA5F /* ResultViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResultViewController.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A9FFDAEE2A868C3C0007EA5F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A9FFDB042A868C3D0007EA5F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A9FFDB0E2A868C3D0007EA5F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A9FFDAE82A868C3C0007EA5F = {
+			isa = PBXGroup;
+			children = (
+				A94911412F364628009ED3B7 /* minecraft.mp3 */,
+				A949113F2F364614009ED3B7 /* buton.wav */,
+				A949113D2F3645F4009ED3B7 /* Apple Pay Success Sound Effect.mp3 */,
+				A9FFDAF32A868C3C0007EA5F /* Aklindan Bir Sayi Tut */,
+				A9FFDB0A2A868C3D0007EA5F /* Aklindan Bir Sayi TutTests */,
+				A9FFDB142A868C3D0007EA5F /* Aklindan Bir Sayi TutUITests */,
+				A9FFDAF22A868C3C0007EA5F /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A9FFDAF22A868C3C0007EA5F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A9FFDAF12A868C3C0007EA5F /* Aklindan Bir Sayi Tut.app */,
+				A9FFDB072A868C3D0007EA5F /* Aklindan Bir Sayi TutTests.xctest */,
+				A9FFDB112A868C3D0007EA5F /* Aklindan Bir Sayi TutUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A9FFDAF32A868C3C0007EA5F /* Aklindan Bir Sayi Tut */ = {
+			isa = PBXGroup;
+			children = (
+				A9FFDAF42A868C3C0007EA5F /* AppDelegate.swift */,
+				A9FFDAF62A868C3C0007EA5F /* SceneDelegate.swift */,
+				A9FFDAFA2A868C3C0007EA5F /* Main.storyboard */,
+				A9FFDB242A8697E30007EA5F /* New Group */,
+				A9FFDAFD2A868C3D0007EA5F /* Assets.xcassets */,
+				A9FFDAFF2A868C3D0007EA5F /* LaunchScreen.storyboard */,
+				A9C4A3AD2A86C0190081D6E7 /* Minecraft.ttf */,
+				A9FFDB022A868C3D0007EA5F /* Info.plist */,
+			);
+			path = "Aklindan Bir Sayi Tut";
+			sourceTree = "<group>";
+		};
+		A9FFDB0A2A868C3D0007EA5F /* Aklindan Bir Sayi TutTests */ = {
+			isa = PBXGroup;
+			children = (
+				A9FFDB0B2A868C3D0007EA5F /* Aklindan_Bir_Sayi_TutTests.swift */,
+			);
+			path = "Aklindan Bir Sayi TutTests";
+			sourceTree = "<group>";
+		};
+		A9FFDB142A868C3D0007EA5F /* Aklindan Bir Sayi TutUITests */ = {
+			isa = PBXGroup;
+			children = (
+				A9400DBA2F36447300269ACA /* anan2.mp3 */,
+				A9400DBB2F36448B00269ACA /* anan2.mp3 */,
+				A9BED6F82A86EAC2004F0584 /* Apple Pay Success Sound Effect.mp3 */,
+				A9FFDB152A868C3D0007EA5F /* Aklindan_Bir_Sayi_TutUITests.swift */,
+				A9FFDB172A868C3D0007EA5F /* Aklindan_Bir_Sayi_TutUITestsLaunchTests.swift */,
+				A9BED6FA2A86EACE004F0584 /* buton.wav */,
+				A9A06C9F2A8788B800F6F98D /* minecraft.mp3 */,
+				A9811A992A910A44001D222C /* anan.m4a */,
+				A9811A9B2A910A7C001D222C /* anan2.mp3 */,
+			);
+			path = "Aklindan Bir Sayi TutUITests";
+			sourceTree = "<group>";
+		};
+		A9FFDB242A8697E30007EA5F /* New Group */ = {
+			isa = PBXGroup;
+			children = (
+				A9FFDAF82A868C3C0007EA5F /* ViewController.swift */,
+				A9FFDB252A8698020007EA5F /* ResultViewController.swift */,
+			);
+			path = "New Group";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A9FFDAF02A868C3C0007EA5F /* Aklindan Bir Sayi Tut */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A9FFDB1B2A868C3D0007EA5F /* Build configuration list for PBXNativeTarget "Aklindan Bir Sayi Tut" */;
+			buildPhases = (
+				A9FFDAED2A868C3C0007EA5F /* Sources */,
+				A9FFDAEE2A868C3C0007EA5F /* Frameworks */,
+				A9FFDAEF2A868C3C0007EA5F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Aklindan Bir Sayi Tut";
+			productName = "Aklindan Bir Sayi Tut";
+			productReference = A9FFDAF12A868C3C0007EA5F /* Aklindan Bir Sayi Tut.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A9FFDB062A868C3D0007EA5F /* Aklindan Bir Sayi TutTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A9FFDB1E2A868C3D0007EA5F /* Build configuration list for PBXNativeTarget "Aklindan Bir Sayi TutTests" */;
+			buildPhases = (
+				A9FFDB032A868C3D0007EA5F /* Sources */,
+				A9FFDB042A868C3D0007EA5F /* Frameworks */,
+				A9FFDB052A868C3D0007EA5F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A9FFDB092A868C3D0007EA5F /* PBXTargetDependency */,
+			);
+			name = "Aklindan Bir Sayi TutTests";
+			productName = "Aklindan Bir Sayi TutTests";
+			productReference = A9FFDB072A868C3D0007EA5F /* Aklindan Bir Sayi TutTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		A9FFDB102A868C3D0007EA5F /* Aklindan Bir Sayi TutUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A9FFDB212A868C3D0007EA5F /* Build configuration list for PBXNativeTarget "Aklindan Bir Sayi TutUITests" */;
+			buildPhases = (
+				A9FFDB0D2A868C3D0007EA5F /* Sources */,
+				A9FFDB0E2A868C3D0007EA5F /* Frameworks */,
+				A9FFDB0F2A868C3D0007EA5F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A9FFDB132A868C3D0007EA5F /* PBXTargetDependency */,
+			);
+			name = "Aklindan Bir Sayi TutUITests";
+			productName = "Aklindan Bir Sayi TutUITests";
+			productReference = A9FFDB112A868C3D0007EA5F /* Aklindan Bir Sayi TutUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A9FFDAE92A868C3C0007EA5F /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1430;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					A9FFDAF02A868C3C0007EA5F = {
+						CreatedOnToolsVersion = 14.3.1;
+					};
+					A9FFDB062A868C3D0007EA5F = {
+						CreatedOnToolsVersion = 14.3.1;
+						TestTargetID = A9FFDAF02A868C3C0007EA5F;
+					};
+					A9FFDB102A868C3D0007EA5F = {
+						CreatedOnToolsVersion = 14.3.1;
+						TestTargetID = A9FFDAF02A868C3C0007EA5F;
+					};
+				};
+			};
+			buildConfigurationList = A9FFDAEC2A868C3C0007EA5F /* Build configuration list for PBXProject "Aklindan Bir Sayi Tut" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A9FFDAE82A868C3C0007EA5F;
+			productRefGroup = A9FFDAF22A868C3C0007EA5F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A9FFDAF02A868C3C0007EA5F /* Aklindan Bir Sayi Tut */,
+				A9FFDB062A868C3D0007EA5F /* Aklindan Bir Sayi TutTests */,
+				A9FFDB102A868C3D0007EA5F /* Aklindan Bir Sayi TutUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A9FFDAEF2A868C3C0007EA5F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A94911422F364628009ED3B7 /* minecraft.mp3 in Resources */,
+				A94911402F364614009ED3B7 /* buton.wav in Resources */,
+				A949113E2F3645F4009ED3B7 /* Apple Pay Success Sound Effect.mp3 in Resources */,
+				A973F3902A8BE0F6007D2305 /* Main.storyboard in Resources */,
+				A9B397412A8A91AD000DECD6 /* Minecraft.ttf in Resources */,
+				A9400DBC2F36448B00269ACA /* anan2.mp3 in Resources */,
+				A9FFDB012A868C3D0007EA5F /* LaunchScreen.storyboard in Resources */,
+				A9FFDAFE2A868C3D0007EA5F /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A9FFDB052A868C3D0007EA5F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A9FFDB0F2A868C3D0007EA5F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A9BED6F92A86EAC2004F0584 /* Apple Pay Success Sound Effect.mp3 in Resources */,
+				A9BED6FB2A86EACE004F0584 /* buton.wav in Resources */,
+				A9A06CA02A8788B800F6F98D /* minecraft.mp3 in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A9FFDAED2A868C3C0007EA5F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A9FFDAF92A868C3C0007EA5F /* ViewController.swift in Sources */,
+				A9FFDAF52A868C3C0007EA5F /* AppDelegate.swift in Sources */,
+				A9FFDAF72A868C3C0007EA5F /* SceneDelegate.swift in Sources */,
+				A9FFDB262A8698020007EA5F /* ResultViewController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A9FFDB032A868C3D0007EA5F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A9FFDB0C2A868C3D0007EA5F /* Aklindan_Bir_Sayi_TutTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A9FFDB0D2A868C3D0007EA5F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A9FFDB182A868C3D0007EA5F /* Aklindan_Bir_Sayi_TutUITestsLaunchTests.swift in Sources */,
+				A9FFDB162A868C3D0007EA5F /* Aklindan_Bir_Sayi_TutUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A9FFDB092A868C3D0007EA5F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A9FFDAF02A868C3C0007EA5F /* Aklindan Bir Sayi Tut */;
+			targetProxy = A9FFDB082A868C3D0007EA5F /* PBXContainerItemProxy */;
+		};
+		A9FFDB132A868C3D0007EA5F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A9FFDAF02A868C3C0007EA5F /* Aklindan Bir Sayi Tut */;
+			targetProxy = A9FFDB122A868C3D0007EA5F /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		A9FFDAFA2A868C3C0007EA5F /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				A9FFDAFB2A868C3C0007EA5F /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		A9FFDAFF2A868C3D0007EA5F /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				A9FFDB002A868C3D0007EA5F /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		A9FFDB192A868C3D0007EA5F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.4;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		A9FFDB1A2A868C3D0007EA5F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.4;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		A9FFDB1C2A868C3D0007EA5F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4Q648X45Y7;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Aklindan Bir Sayi Tut/Info.plist";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "karakasbuild.Aklindan-Bir-Sayi-Tut";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A9FFDB1D2A868C3D0007EA5F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4Q648X45Y7;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Aklindan Bir Sayi Tut/Info.plist";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "karakasbuild.Aklindan-Bir-Sayi-Tut";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		A9FFDB1F2A868C3D0007EA5F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 9ATAR62A4L;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "karakasbuild.Aklindan-Bir-Sayi-TutTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Aklindan Bir Sayi Tut.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Aklindan Bir Sayi Tut";
+			};
+			name = Debug;
+		};
+		A9FFDB202A868C3D0007EA5F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 9ATAR62A4L;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "karakasbuild.Aklindan-Bir-Sayi-TutTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Aklindan Bir Sayi Tut.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Aklindan Bir Sayi Tut";
+			};
+			name = Release;
+		};
+		A9FFDB222A868C3D0007EA5F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 9ATAR62A4L;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "karakasbuild.Aklindan-Bir-Sayi-TutUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Aklindan Bir Sayi Tut";
+			};
+			name = Debug;
+		};
+		A9FFDB232A868C3D0007EA5F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 9ATAR62A4L;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "karakasbuild.Aklindan-Bir-Sayi-TutUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Aklindan Bir Sayi Tut";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A9FFDAEC2A868C3C0007EA5F /* Build configuration list for PBXProject "Aklindan Bir Sayi Tut" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A9FFDB192A868C3D0007EA5F /* Debug */,
+				A9FFDB1A2A868C3D0007EA5F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A9FFDB1B2A868C3D0007EA5F /* Build configuration list for PBXNativeTarget "Aklindan Bir Sayi Tut" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A9FFDB1C2A868C3D0007EA5F /* Debug */,
+				A9FFDB1D2A868C3D0007EA5F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A9FFDB1E2A868C3D0007EA5F /* Build configuration list for PBXNativeTarget "Aklindan Bir Sayi TutTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A9FFDB1F2A868C3D0007EA5F /* Debug */,
+				A9FFDB202A868C3D0007EA5F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A9FFDB212A868C3D0007EA5F /* Build configuration list for PBXNativeTarget "Aklindan Bir Sayi TutUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A9FFDB222A868C3D0007EA5F /* Debug */,
+				A9FFDB232A868C3D0007EA5F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A9FFDAE92A868C3C0007EA5F /* Project object */;
+}
